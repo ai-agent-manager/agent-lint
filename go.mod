@@ -3,8 +3,8 @@ module github.com/ai-agent-manager/agent-lint
 go 1.22
 
 require (
-	github.com/bmatcuk/doublestar/v4 v4.10.4
-	github.com/dlclark/regexp2 v1.11.0
+	github.com/bmatcuk/doublestar/v4 v4.10.7
+	github.com/dlclark/regexp2 v1.12.0
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
 	github.com/spf13/cobra v1.10.2
 	gopkg.in/yaml.v3 v3.0.1
